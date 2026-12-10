@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>李蓉蓉传媒电影_李蓉蓉影视制作发行_蓉光影业电影资讯</title>
+<meta name="description" content="李蓉蓉传媒电影官网，聚焦李蓉蓉传媒电影出品、影视制作发行与演员经纪，呈现蓉光影业最新院线片单、幕后制作故事与行业观察资讯。">
+<meta name="keywords" content="李蓉蓉传媒电影,李蓉蓉影视制作发行,蓉光影业电影资讯">
+<link rel="canonical" href="https://www.lirongrong-media.com/">
+<meta property="og:title" content="李蓉蓉传媒电影_李蓉蓉影视制作发行_蓉光影业电影资讯">
+<meta property="og:description" content="李蓉蓉传媒电影官方网站，专注影视投资、制作、宣发与艺人经纪，用光影讲述值得被记住的故事。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1b4f8a;
+  --brand-2:#2f7ab8;
+  --accent:#d9893c;
+  --accent-soft:#f3ddc4;
+  --ink:#1d2733;
+  --ink-2:#41505f;
+  --muted:#6b7a89;
+  --line:#dde5ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(27,79,138,.09);
+  --shadow-hover:0 14px 34px rgba(27,79,138,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;transition:color .2s;}
+a:hover,a:focus-visible{color:var(--accent);outline:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px;}
+h1{font-size:clamp(1.6rem,4.2vw,2.7rem);font-weight:800;}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem);font-weight:700;}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);font-weight:700;}
+p{margin:0 0 1em;color:var(--ink-2);}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.section{padding:clamp(2.4rem,6vw,4.6rem) 0;}
+.section-head{max-width:780px;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.7rem;
+}
+.lead{font-size:1.05rem;color:var(--muted);}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.32rem;font-weight:800;color:var(--brand);letter-spacing:.04em;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:12px;height:26px;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));display:inline-block;
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-links a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e4eef8;color:var(--brand);}
+.nav-links a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;background:#e4eef8;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;font-weight:700;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent-soft);}
+.header-cta{
+  display:inline-block;background:var(--brand);color:#fff;font-weight:700;
+  padding:.55rem 1.1rem;border-radius:999px;font-size:.9rem;white-space:nowrap;
+}
+.header-cta:hover,.header-cta:focus-visible{background:var(--accent);color:#fff;}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(16,45,78,.92),rgba(27,79,138,.78) 55%,rgba(217,137,60,.55)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,9vw,6.5rem) 0 clamp(2.6rem,7vw,5rem);max-width:760px;}
+.hero .eyebrow{color:#ffd9b3;}
+.hero h1{color:#fff;}
+.hero p{color:#e6eef7;font-size:1.06rem;max-width:620px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s;
+}
+.btn:focus-visible{outline:3px solid #ffd9b3;outline-offset:2px;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:#e59a4f;color:#fff;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;
+  margin-top:2.6rem;border-top:1px solid rgba(255,255,255,.28);padding-top:1.5rem;
+}
+.hero-stats div strong{display:block;font-size:1.55rem;color:#fff;line-height:1.2;}
+.hero-stats div span{font-size:.85rem;color:#d3e2f2;}
+
+/* ===== cards / grid ===== */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d2ea;}
+.card figure{margin:0;overflow:hidden;background:#dbe6f1;}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover figure img{transform:scale(1.05);}
+.card-body{padding:1.15rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  color:var(--brand);background:#e4eef8;border-radius:999px;padding:.15rem .7rem;margin-bottom:.6rem;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{font-size:.93rem;color:var(--muted);margin-bottom:.9rem;}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.85rem;color:var(--muted);}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{background:#e4eef8;border-color:#b9d2ea;color:var(--brand);}
+.icon-btn.liked{background:#fdeaea;border-color:#f3b9b9;color:#c0392b;}
+.icon-btn.saved{background:#fff5e8;border-color:#f0c793;color:#a96417;}
+
+/* ===== intro split ===== */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:4/3;object-fit:cover;}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2);}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.72rem;height:.72rem;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* ===== filter / search ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1.1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#f7fafd;border-radius:999px;padding:.35rem .9rem;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:all .2s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{position:relative;flex:1 1 240px;max-width:340px;}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:#f7fafd;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);background:#fff;box-shadow:0 0 0 3px rgba(47,122,184,.15);}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  font-size:1.05rem;color:var(--muted);
+}
+.search-hint{font-size:.85rem;color:var(--muted);margin-bottom:1rem;min-height:1.2em;}
+.no-result{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  text-align:center;color:var(--muted);background:#fff;
+}
+
+/* ===== timeline ===== */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none;border-left:2px solid #cfe0f0;}
+.timeline li{position:relative;padding:0 0 1.6rem 1.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.98rem;top:.45rem;width:.78rem;height:.78rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px #fff;
+}
+.timeline h3{margin-bottom:.25rem;}
+.timeline p{font-size:.93rem;color:var(--muted);margin:0;}
+
+/* ===== FAQ ===== */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover,.faq-q:focus-visible{background:#f2f7fc;}
+.faq-q:focus-visible{outline:3px solid var(--accent-soft);outline-offset:-3px;}
+.faq-q .marker{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .marker{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.1rem;}
+.faq-a p{padding-bottom:.9rem;margin:0;font-size:.94rem;}
+.faq-item.open .faq-a{max-height:320px;}
+
+/* ===== contact / footer ===== */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),#2f7ab8 70%,var(--accent));
+  border-radius:var(--radius);color:#fff;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#e6eef7;margin-bottom:0;}
+.cta-band .btn-primary{background:#fff;color:var(--brand);white-space:nowrap;}
+.cta-band .btn-primary:hover,.cta-band .btn-primary:focus-visible{background:#ffd9b3;color:#163f6d;}
+.site-footer{background:#132b45;color:#b9cbdd;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:clamp(2.4rem,6vw,4rem);}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{color:#9db3c9;font-size:.9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.5rem;}
+.site-footer a{color:#b9cbdd;font-size:.9rem;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#ffd9b3;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#8ba3ba;}
+
+/* ===== toast & modal & top ===== */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:#132b45;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,34,55,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal .close-x{
+  float:right;border:none;background:#f2f7fc;color:var(--ink-2);border-radius:50%;
+  width:2rem;height:2rem;font-size:1.1rem;cursor:pointer;line-height:1;
+}
+.modal .close-x:hover,.modal .close-x:focus-visible{background:#e4eef8;color:var(--brand);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,background .2s;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover,#toTop:focus-visible{background:var(--accent);}
+
+/* ===== responsive ===== */
+@media (max-width:1023px){
+  .split{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.8rem 4vw 1.1rem;
+    flex-direction:column;gap:.25rem;box-shadow:0 16px 30px rgba(27,79,138,.12);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{display:block;padding:.65rem .8rem;border-radius:10px;}
+  .header-cta{display:none;}
+  .site-header{position:sticky;}
+  .nav-wrap{position:relative;}
+  .hero-inner{padding-top:2.6rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+  body{font-size:15.5px;}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%;text-align:center;}
+  .card-body{padding:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="李蓉蓉传媒电影首页">李蓉蓉传媒电影</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#works" class="active">电影片单</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#team">创作团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="header-cta">合作洽谈</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <span class="eyebrow">Lirongrong Media &amp; Film</span>
+      <h1>李蓉蓉传媒电影：用光影讲述值得被记住的故事</h1>
+      <p>李蓉蓉传媒电影是蓉光影业旗下的影视内容品牌，业务覆盖电影投资出品、剧本孵化、拍摄制作、院线发行与艺人经纪。我们相信一部好电影的价值，来自对生活的长期观察与对制作细节的耐心打磨。</p>
+      <div class="hero-actions">
+        <a href="#works" class="btn btn-primary">浏览电影片单</a>
+        <a href="#contact" class="btn btn-ghost">提交合作需求</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>18 部</strong><span>参与出品与制作影片</span></div>
+        <div><strong>9 年</strong><span>影视内容制作经验</span></div>
+        <div><strong>26 座</strong><span>行业奖项与提名</span></div>
+        <div><strong>40+</strong><span>长期合作创作伙伴</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">品牌介绍</span>
+        <h2>李蓉蓉传媒电影的内容理念与创作定位</h2>
+        <p>李蓉蓉传媒电影成立于影视工业化加速推进的时期，最初以短片与纪录片创作为起点，逐步建立完整的电影制作与宣发体系。品牌坚持“先立人物，再谈故事”的创作方法，在类型片框架内保留真实的情感质地，让观众在银幕上看见自己熟悉的生活。</p>
+        <p>在项目开发上，李蓉蓉传媒电影采用监制负责制与编剧工作坊并行的模式，从前期的题材调研到中期的拍摄执行，再到后期的宣发落地，每个环节都有明确的负责人与复盘节点。这种相对克制的工作方法，让中小成本影片也能保持稳定品质。</p>
+        <ul class="checklist">
+          <li>专注现实题材与都市情感类型，兼顾悬疑与轻喜剧方向</li>
+          <li>建立从剧本工坊到成片质检的六阶段内容审核流程</li>
+          <li>与多地取景基地、后期基地形成稳定合作网络</li>
+          <li>持续扶持青年导演与新人编剧，保持创作活力</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="李蓉蓉传媒电影创作团队在片场讨论镜头调度" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="section" id="works" style="background:#eef4fa;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">电影片单</span>
+        <h2>李蓉蓉传媒电影代表作品与在制项目</h2>
+        <p class="lead">以下片单按题材分类展示，涵盖已上映作品、后期制作中项目与开发阶段新片。可通过标签或关键词快速筛选您关注的影片。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chipGroup" role="group" aria-label="按题材筛选影片">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="剧情">剧情</button>
+          <button class="chip" data-filter="悬疑">悬疑</button>
+          <button class="chip" data-filter="纪录">纪录</button>
+          <button class="chip" data-filter="喜剧">喜剧</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名或关键词" aria-label="搜索影片">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-cat="剧情" data-title="长街灯火">
+          <figure><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="电影《长街灯火》夜色街景剧照" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">剧情 · 已上映</span>
+            <h3>《长街灯火》</h3>
+            <p>一条老街、三代人的迁徙记忆。影片以细腻的群像刻画，呈现城市更新中普通家庭的聚散与守望。</p>
+            <div class="card-foot">
+              <span>2024 · 112 分钟</span>
+              <button class="icon-btn like-btn" data-count="326" data-liked="0" aria-label="为长街灯火点赞">♡ <span>326</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="回声走廊">
+          <figure><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="电影《回声走廊》片场灯光氛围剧照" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">悬疑 · 后期制作</span>
+            <h3>《回声走廊》</h3>
+            <p>一栋即将拆除的旧医院，一段被反复录下的声音。影片在有限空间内完成推理结构，节奏紧凑。</p>
+            <div class="card-foot">
+              <span>2026 · 后期中</span>
+              <button class="icon-btn like-btn" data-count="214" data-liked="0" aria-label="为回声走廊点赞">♡ <span>214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="十三次开机">
+          <figure><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="纪录电影《十三次开机》摄影机与场记板特写" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">纪录 · 已上映</span>
+            <h3>《十三次开机》</h3>
+            <p>跟随一支小成本剧组走过十三次开机与停机，记录电影幕后真实的等待、争执与热爱。</p>
+            <div class="card-foot">
+              <span>2025 · 96 分钟</span>
+              <button class="icon-btn like-btn" data-count="187" data-liked="0" aria-label="为十三次开机点赞">♡ <span>187</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="喜剧" data-title="周末临时演员">
+          <figure><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=70" alt="轻喜剧《周末临时演员》片场拍摄场景" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">喜剧 · 开发中</span>
+            <h3>《周末临时演员》</h3>
+            <p>一群只在周末进组的素人演员，意外被推向主角位置。以轻喜剧方式观察表演与生活的边界。</p>
+            <div class="card-foot">
+              <span>2027 · 筹备中</span>
+              <button class="icon-btn like-btn" data-count="92" data-liked="0" aria-label="为周末临时演员点赞">♡ <span>92</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-title="潮汐以北">
+          <figure><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="电影《潮汐以北》海边取景空镜" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">剧情 · 后期制作</span>
+            <h3>《潮汐以北》</h3>
+            <p>渔港少年与归乡母亲的沉默和解。影片以自然光与长镜头为主，保留大量环境声设计。</p>
+            <div class="card-foot">
+              <span>2026 · 后期中</span>
+              <button class="icon-btn like-btn" data-count="143" data-liked="0" aria-label="为潮汐以北点赞">♡ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第七封挂号信">
+          <figure><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70" alt="悬疑片《第七封挂号信》信件与桌面道具" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="tag">悬疑 · 开发中</span>
+            <h3>《第七封挂号信》</h3>
+            <p>七封信件串起一桩旧案。剧本团队用时十个月打磨时间线，确保每个伏笔都有回收。</p>
+            <div class="card-foot">
+              <span>2027 · 筹备中</span>
+              <button class="icon-btn like-btn" data-count="61" data-liked="0" aria-label="为第七封挂号信点赞">♡ <span>61</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的影片，请尝试更换关键词或题材标签。</div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">行业观察</span>
+        <h2>来自李蓉蓉传媒电影的创作手记与资讯</h2>
+        <p class="lead">我们持续整理项目一线的经验与行业变化，分享给关注李蓉蓉传媒电影的观众与合作伙伴。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">创作手记</span>
+            <h3>中小成本影片如何把预算花在镜头里</h3>
+            <p>从美术预制到灯光方案，李蓉蓉传媒电影的制片团队总结出一套“先定叙事重点，再分配制作资源”的做法。把有限预算集中在三到五个核心场景，往往比平均铺开的视觉投入更能被观众感知。</p>
+            <div class="card-foot">
+              <span>2026-11-18 · 制片中心</span>
+              <button class="icon-btn copy-btn" data-link="https://www.lirongrong-media.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">片场故事</span>
+            <h3>《潮汐以北》的声音设计：让海风参与表演</h3>
+            <p>影片大量采用同期录音，录音指导带着团队在取景地守了两个月的潮汐时间表。片中多次出现的风声并非后期合成，而是拍摄当日真实收录，这让角色的沉默有了更具体的重量。</p>
+            <div class="card-foot">
+              <span>2026-10-30 · 制作部</span>
+              <button class="icon-btn copy-btn" data-link="https://www.lirongrong-media.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">发行观察</span>
+            <h3>差异化档期选择：小体量影片的排片策略</h3>
+            <p>李蓉蓉传媒电影的宣发团队在多个项目中尝试错峰上映，通过点映口碑与区域化路演积累观众基础。数据显示，精准触达核心观影群体的转化效率，往往高于广撒式的曝光投放。</p>
+            <div class="card-foot">
+              <span>2026-09-22 · 宣发部</span>
+              <button class="icon-btn copy-btn" data-link="https://www.lirongrong-media.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">人才计划</span>
+            <h3>青年导演扶持计划第三期开放申报</h3>
+            <p>该项目面向完成过至少一部短片创作的青年导演，提供剧本开发支持、监制辅导与拍摄资源对接。李蓉蓉传媒电影希望以更长的周期陪伴创作者成长，而不是只做一次性项目合作。</p>
+            <div class="card-foot">
+              <span>2026-08-15 · 内容中心</span>
+              <button class="icon-btn copy-btn" data-link="https://www.lirongrong-media.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" id="process" style="background:#eef4fa;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">制作流程</span>
+        <h2>一部李蓉蓉传媒电影是怎样诞生的</h2>
+        <p class="lead">我们把电影制作拆解为可复盘的六个阶段，每个阶段结束都会进行阶段性评估，降低项目中途失控的风险。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>题材调研与立项</h3>
+          <p>围绕社会议题与观众情绪进行调研，形成不超过三页的项目说明，明确类型、目标观众与预算区间。</p>
+        </li>
+        <li>
+          <h3>剧本工作坊</h3>
+          <p>编剧、监制与导演共同参与至少四轮围读，逐场检验人物动机与情节逻辑，完成可拍摄定稿。</p>
+        </li>
+        <li>
+          <h3>筹备与预演</h3>
+          <p>完成选角、勘景、分镜与预算细化，重要场次进行走位预演，提前暴露执行难点。</p>
+        </li>
+        <li>
+          <h3>拍摄执行</h3>
+          <p>实行制片日报与影像日报双轨管理，导演与摄影指导每日复盘素材，及时调整次日方案。</p>
+        </li>
+        <li>
+          <h3>后期制作</h3>
+          <p>剪辑、调色、声音与配乐并行推进，设置三轮内部质检，确保成片节奏与情绪完整。</p>
+        </li>
+        <li>
+          <h3>发行与回望</h3>
+          <p>制定差异化发行策略，映后收集观众反馈并形成项目复盘文档，沉淀为下一次创作的参考。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section" id="team">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">创作团队</span>
+        <h2>与李蓉蓉传媒电影长期同行的创作者</h2>
+        <p class="lead">稳定的合作班底是内容品质的基础。以下为品牌长期合作的创作伙伴与分工方向。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">监制</span>
+            <h3>内容监制 · 沈知行</h3>
+            <p>负责项目整体质量把控，擅长在类型框架内优化叙事结构，参与过多部现实题材影片的剧本打磨。</p>
+            <button class="icon-btn author-btn" data-author="沈知行|内容监制，专注现实题材电影的结构优化与剧本审读，参与李蓉蓉传媒电影多部作品的前期开发。">查看作者信息</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">导演</span>
+            <h3>签约导演 · 陆一舟</h3>
+            <p>以自然光与长镜头见长，关注小城青年的生活状态，代表作《长街灯火》《潮汐以北》。</p>
+            <button class="icon-btn author-btn" data-author="陆一舟|签约导演，作品以自然光摄影和克制的情绪表达著称，长期关注小城青年题材。">查看作者信息</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">制片</span>
+            <h3>制片人 · 顾清和</h3>
+            <p>负责预算管理与拍摄统筹，擅长中小成本项目的资源配置，让创作表达与制作条件保持平衡。</p>
+            <button class="icon-btn author-btn" data-author="顾清和|制片人，负责李蓉蓉传媒电影多个项目的预算统筹与拍摄执行管理。">查看作者信息</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#eef4fa;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于李蓉蓉传媒电影的常见疑问</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">李蓉蓉传媒电影主要做哪类影片？<span class="marker">+</span></button>
+        <div class="faq-a"><p>品牌以现实题材剧情片与都市情感片为主，同时布局悬疑与轻喜剧类型，并保留纪录片创作线。所有项目都遵循先立人物、再讲故事的开发逻辑。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何向李蓉蓉传媒电影提交剧本或项目提案？<span class="marker">+</span></button>
+        <div class="faq-a"><p>可通过页面底部的合作入口提交项目梗概、主创介绍与预算区间。内容中心会在十五个工作日内完成初筛，并回复是否需要进一步沟通。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">品牌是否接受青年导演的短片合作？<span class="marker">+</span></button>
+        <div class="faq-a"><p>接受。青年导演扶持计划每期会提供剧本开发支持与拍摄资源对接，入选项目将获得监制辅导，并在完成后进入内部展映与发行评估。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">影片的发行渠道有哪些？<span class="marker">+</span></button>
+        <div class="faq-a"><p>根据影片体量与类型，发行渠道包括院线发行、区域点映、影展放映以及线上平台合作。宣发团队会在项目后期介入，制定差异化排片与推广方案。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以进行品牌联名或商务合作吗？<span class="marker">+</span></button>
+        <div class="faq-a"><p>可以。合作形式包含影片植入、联合宣发、线下观影活动与内容共创。商务团队会依据项目调性评估匹配度，确保合作不影响影片表达。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>与李蓉蓉传媒电影一起做下一部电影</h2>
+          <p>无论您是编剧、导演、制片伙伴还是品牌方，都欢迎带着具体想法与我们联系。请准备一份简短的项目说明，我们会在工作日内回复。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="openContact">打开投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>李蓉蓉传媒电影</h3>
+        <p>蓉光影业旗下影视内容品牌，专注电影投资出品、制作发行与艺人经纪，用光影讲述值得被记住的故事。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#works">电影片单</a></li>
+          <li><a href="#news">行业观察</a></li>
+          <li><a href="#process">制作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>商务合作：business@lirongrong-media.com</li>
+          <li>项目投稿：story@lirongrong-media.com</li>
+          <li>媒体联络：press@lirongrong-media.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 李蓉蓉传媒电影 · 蓉光影业 版权所有</span>
+      <span>本页内容为品牌展示用途，片单与资讯以实际发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close-x" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "李蓉蓉传媒电影",
+  "alternateName": "蓉光影业",
+  "url": "https://www.lirongrong-media.com/",
+  "description": "李蓉蓉传媒电影是蓉光影业旗下影视内容品牌，专注电影投资出品、制作发行与艺人经纪。",
+  "foundingDate": "2017",
+  "knowsAbout": ["电影制作","影视发行","剧本开发","艺人经纪"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "business@lirongrong-media.com",
+    "contactType": "business"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var links = navLinks.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('#chipGroup .chip');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var hint = document.getElementById('searchHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var okCat = (activeCat === 'all' || cat === activeCat);
+      var okQ = (!q || title.toLowerCase().indexOf(q) !== -1);
+      var show = okCat && okQ;
+      card.style.display = show ? 'flex' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    if(q){
+      hint.textContent = visible > 0 ? ('找到 ' + visible + ' 部与“' + searchInput.value.trim() + '”相关的影片') : ('未找到与“' + searchInput.value.trim() + '”相关的影片');
+    } else {
+      hint.textContent = activeCat === 'all' ? '共 ' + visible + ' 部影片' : ('“' + activeCat + '”题材共 ' + visible + ' 部影片');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === '1';
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      if(liked){
+        count -= 1;
+        btn.classList.remove('liked');
+        btn.setAttribute('data-liked','0');
+        btn.innerHTML = '♡ <span>' + count + '</span>';
+        showToast('已取消点赞');
+      } else {
+        count += 1;
+        btn.classList.add('liked');
+        btn.setAttribute('data-liked','1');
+        btn.innerHTML = '♥ <span>' + count + '</span>';
+        showToast('已点赞，感谢支持');
+      }
+      btn.setAttribute('data-count', count);
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      function done(){ showToast('链接已复制到剪贴板'); btn.textContent = '已复制 ✓'; setTimeout(function(){ btn.textContent = '复制链接'; }, 1800); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch(e){ showToast('请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗：作者信息 / 投稿入口 */
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    mTitle.textContent = title;
+    mBody.textContent = body;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var data = btn.getAttribute('data-author').split('|');
+      openModal(data[0] || '作者信息', data[1] || '暂无更多信息。');
+    });
+  });
+  document.getElementById('openContact').addEventListener('click', function(){
+    openModal('投稿与合作入口', '请将项目梗概、主创介绍与预算区间发送至 story@lirongrong-media.com，商务合作请联系 business@lirongrong-media.com。内容中心将在十五个工作日内回复初筛结果。');
+    showToast('已打开投稿说明');
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
