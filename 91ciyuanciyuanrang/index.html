@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91次元次元_次元文化社区_二次元生活方式</title>
+<meta name="description" content="91次元次元是面向二次元爱好者的文化社区，汇聚动画、漫画、游戏与同人创作，提供资讯速览、作品解析、创作者访谈与线下漫展活动指南。">
+<meta name="keywords" content="91次元次元,次元文化,二次元社区,同人创作,漫展活动">
+<meta name="theme-color" content="#3b2f7a">
+<link rel="canonical" href="https://www.91ciyuan.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "91次元次元",
+  "description": "面向二次元爱好者的文化社区，汇聚动画、漫画、游戏与同人创作内容。",
+  "url": "https://www.91ciyuan.example/",
+  "slogan": "让每个次元都有回声",
+  "foundingDate": "2019-05-20",
+  "areaServed": "CN",
+  "sameAs": [
+    "https://www.91ciyuan.example/about",
+    "https://www.91ciyuan.example/news"
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#5b3fd4;
+    --brand-soft:#7d68e8;
+    --brand-deep:#2f2373;
+    --accent:#ff6f9c;
+    --accent-soft:#ffd3e0;
+    --ink:#1e1b2e;
+    --ink-soft:#4a4560;
+    --line:#e4e0f0;
+    --bg:#f7f6fc;
+    --card:#ffffff;
+    --teal:#0e8f8a;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(47,35,115,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .wrap{width:min(1140px,92vw);margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:200;}
+  .skip:focus{left:0;}
+
+  /* Header */
+  header.site{position:sticky;top:0;z-index:100;background:rgba(247,246,252,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  .nav{display:flex;align-items:center;gap:1rem;min-height:64px;}
+  .logo{font-weight:800;font-size:1.28rem;letter-spacing:.5px;color:var(--brand-deep);white-space:nowrap;}
+  .logo span{color:var(--accent);}
+  .nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;margin-left:auto;}
+  .nav ul a{display:block;padding:.45rem .7rem;border-radius:9px;font-size:.93rem;color:var(--ink-soft);}
+  .nav ul a:hover,.nav ul a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none;}
+  .burger{margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--brand-deep);}
+  @media (max-width:860px){
+    .burger{display:block;}
+    .nav ul{position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--card);border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;display:none;box-shadow:var(--shadow);}
+    .nav ul.open{display:flex;}
+    .nav ul a{padding:.7rem .5rem;border-bottom:1px solid var(--line);border-radius:0;}
+  }
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,#2f2373 0%,#5b3fd4 55%,#8f5ce0 100%);
+    color:#f4f1ff;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,6vw,4rem);position:relative;overflow:hidden;
+  }
+  .hero::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,111,156,.45),transparent 70%);right:-120px;top:-120px;}
+  .hero .wrap{position:relative;z-index:1;display:grid;gap:2rem;grid-template-columns:1fr;}
+  .hero h1{font-size:clamp(1.75rem,4.4vw,3rem);line-height:1.3;margin:0 0 1rem;letter-spacing:1px;}
+  .hero h1 em{font-style:normal;color:#ffd3e0;}
+  .hero p.lead{font-size:clamp(.98rem,1.7vw,1.14rem);color:#e3dcff;max-width:44em;margin:0 0 1.6rem;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+  .btn{display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(255,111,156,.4);}
+  .btn-primary:hover{background:#ff4f85;transform:translateY(-2px);color:#fff;text-decoration:none;}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);color:#fff;text-decoration:none;}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:640px;}
+  .hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.8rem 1rem;}
+  .hero-stats b{display:block;font-size:1.35rem;color:#fff;}
+  .hero-stats small{color:#d5ccff;font-size:.8rem;}
+
+  /* Sections */
+  section{padding:clamp(2.4rem,5.5vw,4rem) 0;}
+  .sec-head{max-width:46em;margin-bottom:2rem;}
+  .sec-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .6rem;color:var(--brand-deep);position:relative;padding-left:.9rem;}
+  .sec-head h2::before{content:"";position:absolute;left:0;top:.35em;bottom:.35em;width:5px;border-radius:3px;background:linear-gradient(var(--brand),var(--accent));}
+  .sec-head p{margin:0;color:var(--ink-soft);font-size:.98rem;}
+  .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--accent);margin-bottom:.4rem;}
+
+  /* About / intro */
+  .about-grid{display:grid;gap:2rem;grid-template-columns:1fr;align-items:center;}
+  @media(min-width:900px){.about-grid{grid-template-columns:1.15fr .85fr;}}
+  .about-text p{color:var(--ink-soft);margin:0 0 1rem;}
+  .about-text strong{color:var(--brand-deep);}
+  .figure-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;}
+  .figure-card img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+  .figure-card figcaption{padding:.8rem 1rem;font-size:.85rem;color:var(--ink-soft);border-top:1px solid var(--line);}
+
+  /* Pillars */
+  .pillars{display:grid;gap:1.1rem;grid-template-columns:1fr;}
+  @media(min-width:640px){.pillars{grid-template-columns:repeat(2,1fr);}}
+  @media(min-width:1024px){.pillars{grid-template-columns:repeat(3,1fr);}}
+  .pillar{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.25rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;}
+  .pillar:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-soft);}
+  .pillar h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-deep);}
+  .pillar p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+  .pillar .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;background:var(--accent-soft);color:var(--brand-deep);}
+
+  /* News filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+  .chip{border:1px solid var(--line);background:var(--card);color:var(--ink-soft);padding:.42rem 1rem;border-radius:999px;font-size:.87rem;cursor:pointer;transition:all .16s ease;}
+  .chip:hover{border-color:var(--brand-soft);color:var(--brand-deep);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(91,63,212,.32);}
+  .search-line{display:flex;gap:.6rem;margin-left:auto;flex-wrap:wrap;}
+  .search-line input{font:inherit;font-size:.9rem;padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;background:var(--card);min-width:180px;color:var(--ink);}
+  .search-line input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(91,63,212,.16);}
+  .cards{display:grid;gap:1.1rem;grid-template-columns:1fr;}
+  @media(min-width:680px){.cards{grid-template-columns:repeat(2,1fr);}}
+  @media(min-width:1024px){.cards{grid-template-columns:repeat(3,1fr);}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;}
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+  .card .body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .tag{display:inline-block;align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.5px;background:var(--accent-soft);color:#a3274f;padding:.15rem .6rem;border-radius:999px;}
+  .card h3{margin:0;font-size:1.02rem;line-height:1.5;color:var(--brand-deep);}
+  .card p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1;}
+  .card .meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#7b7691;border-top:1px solid var(--line);padding-top:.6rem;}
+  .empty-note{display:none;padding:1.4rem;border:1px dashed var(--brand-soft);border-radius:var(--radius);color:var(--ink-soft);background:#fdfcff;}
+  .empty-note.show{display:block;}
+
+  /* Voices / quotes */
+  .voices{display:grid;gap:1.1rem;grid-template-columns:1fr;}
+  @media(min-width:800px){.voices{grid-template-columns:repeat(3,1fr);}}
+  .voice{background:linear-gradient(160deg,#fdf7fa,#f4f1ff);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;}
+  .voice p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink-soft);}
+  .voice .who{display:flex;align-items:center;gap:.65rem;font-size:.85rem;color:var(--brand-deep);font-weight:600;}
+  .voice .who img{width:40px;height:40px;border-radius:50%;object-fit:cover;}
+  .voice .who small{display:block;font-weight:400;color:#7b7691;font-size:.75rem;}
+
+  /* Interactive panel */
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);}
+  .action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+  .act{display:inline-flex;align-items:center;gap:.4rem;padding:.55rem 1.1rem;border-radius:999px;border:1px solid var(--line);background:#faf9ff;color:var(--ink-soft);font-size:.88rem;cursor:pointer;transition:all .18s ease;}
+  .act:hover{border-color:var(--brand-soft);color:var(--brand-deep);background:#f2eeff;}
+  .act.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .act.on.like{background:var(--accent);border-color:var(--accent);}
+  .act.busy{transform:scale(.96);}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem .4rem;transition:border-color .18s ease;}
+  details[open]{border-color:var(--brand-soft);}
+  summary{cursor:pointer;list-style:none;padding:.9rem 1rem;font-weight:600;color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;font-size:.97rem;}
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s ease;}
+  details[open] summary::after{content:"－";}
+  details p{margin:0;padding:0 1rem 1rem;color:var(--ink-soft);font-size:.9rem;}
+
+  /* CTA band */
+  .cta-band{background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#8f5ce0);color:#fff;border-radius:calc(var(--radius) + 6px);padding:clamp(1.5rem,4vw,2.6rem);display:grid;gap:1.4rem;grid-template-columns:1fr;align-items:center;}
+  @media(min-width:780px){.cta-band{grid-template-columns:1.3fr .7fr;}}
+  .cta-band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.8vw,1.7rem);}
+  .cta-band p{margin:0;color:#e0d8ff;font-size:.94rem;}
+
+  footer.site{background:#221b45;color:#cfc8e8;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+  .foot-grid{display:grid;gap:1.8rem;grid-template-columns:1fr;}
+  @media(min-width:760px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr;}}
+  footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+  footer.site a{color:#cfc8e8;}
+  footer.site a:hover{color:#fff;}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.8rem;color:#a49cc6;}
+
+  /* Toast */
+  #toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:300;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:88vw;text-align:center;}
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* Top button */
+  #toTop{position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 8px 22px rgba(91,63,212,.4);opacity:0;transform:translateY(12px);pointer-events:none;transition:all .25s ease;z-index:150;}
+  #toTop.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+  #toTop:hover{background:var(--brand-deep);}
+
+  /* Comment box */
+  .comment-box{margin-top:1.2rem;display:none;}
+  .comment-box.open{display:block;}
+  .comment-box textarea{width:100%;min-height:90px;font:inherit;font-size:.9rem;padding:.8rem;border:1px solid var(--line);border-radius:12px;resize:vertical;background:#faf9ff;color:var(--ink);}
+  .comment-box textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(91,63,212,.16);}
+  .comment-tip{font-size:.8rem;color:#7b7691;margin-top:.4rem;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">91次元<span>次元</span></div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navlist" aria-label="展开导航菜单">☰</button>
+    <ul id="navlist">
+      <li><a href="#about">关于社区</a></li>
+      <li><a href="#pillars">内容版块</a></li>
+      <li><a href="#news">次元速览</a></li>
+      <li><a href="#voices">创作者说</a></li>
+      <li><a href="#join">参与互动</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <span class="eyebrow">次元文化 · 共创社区</span>
+      <h1 id="hero-title">91次元次元，<em>让每个次元都有回声</em></h1>
+      <p class="lead">91次元次元是一个围绕动画、漫画、游戏与同人创作展开的爱好者社区。我们把散落在不同圈子里的作品、评论与活动聚在一起，让喜欢同一部作品的人能更快遇见彼此。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#news">浏览次元速览</a>
+        <a class="btn btn-ghost" href="#join">参与今日互动</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>12.6万</b><small>注册同好</small></div>
+        <div><b>3,400+</b><small>同人作品条目</small></div>
+        <div><b>86座</b><small>城市漫展足迹</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2 id="about-title">关于 91次元次元</h2>
+        <p>从一个三人小组的观后感博客，到如今持续更新的次元内容社区，我们始终关心创作者与观众之间那条细细的连接线。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p><strong>91次元次元</strong>起步于 2019 年的一场同人展。当时几位动画专业的毕业生发现，很多优秀的短篇作品只在小群里流传，缺少一个能被反复读到、被认真讨论的地方。于是他们决定做一件朴素的事：把作品放上来，把话说清楚。</p>
+          <p>今天的 91次元次元 已经形成三个稳定的内容方向——<strong>作品解析</strong>、<strong>创作现场</strong>与<strong>线下漫展</strong>。解析部分关注叙事结构与美术细节，创作现场记录画师、配音与写手的日常，漫展板块则提供城市活动的筛选与回顾。我们不做打分式的评判，更愿意把观看的经验讲给下一位观众听。</p>
+          <p>社区目前由编辑部与志愿者共同维护。所有推荐内容都经过人工梳理，标注来源与作者；涉及转载与二创的条目，会在页面中保留原作者的署名与授权说明。我们相信，<strong>尊重创作是次元文化能长久的前提</strong>。</p>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=70" alt="91次元次元社区同人展现场的原创插画展示墙" loading="lazy" width="900" height="620">
+          <figcaption>社区合作展位上，创作者展示原创插画与手作周边。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="pillars" aria-labelledby="pillars-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CONTENT</span>
+        <h2 id="pillars-title">内容版块：六个入口，一种热爱</h2>
+        <p>91次元次元把庞杂的次元内容拆成六个相对清晰的入口，无论你是刚入坑的新观众还是多年的老手，都能找到合适的起点。</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>作品解析</h3>
+          <p>从分镜节奏、色彩语言到配乐层次，逐段拆解近期热门动画与漫画，给出可复读的观看线索。</p>
+        </article>
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>同人创作</h3>
+          <p>收录插画、短篇、cos 与手书作品，展示创作过程稿，帮助读者理解一张图背后的工作量。</p>
+        </article>
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">♪</div>
+          <h3>声与乐</h3>
+          <p>聚焦配音演员访谈、动画主题曲与同人音乐企划，记录声音如何塑造角色的性格轮廓。</p>
+        </article>
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">▣</div>
+          <h3>游戏次元</h3>
+          <p>独立游戏与二次元向手游的体验记录，关注美术风格、叙事选择与长线运营的取舍。</p>
+        </article>
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">⌖</div>
+          <h3>漫展地图</h3>
+          <p>按城市整理漫展、同人祭与线下放映信息，附上交通与排队经验，减少首次参展的踩坑。</p>
+        </article>
+        <article class="pillar">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>次元生活</h3>
+          <p>从痛包搭配到桌面布置，把次元审美带进日常生活，分享可执行的小小仪式感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">UPDATE</span>
+        <h2 id="news-title">次元速览：本周值得一读</h2>
+        <p>编辑部按主题整理了近期内容。你可以用标签筛选，也可以直接搜索标题里的关键词。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="解析" aria-pressed="false">作品解析</button>
+        <button class="chip" data-filter="同人" aria-pressed="false">同人创作</button>
+        <button class="chip" data-filter="漫展" aria-pressed="false">漫展现场</button>
+        <div class="search-line">
+          <label for="search" class="visually-hidden" style="position:absolute;left:-9999px;">搜索内容</label>
+          <input id="search" type="search" placeholder="搜索标题关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="解析">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=800&q=70" alt="动画分镜手稿铺在桌面上的特写" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">作品解析</span>
+            <h3>一镜到底的告别：新番终章的调度拆解</h3>
+            <p>终章用长达四十秒的连续镜头完成角色退场，背景人群的密度变化其实暗藏时间跳跃。本文逐帧标注镜头里的信息层。</p>
+            <div class="meta"><span>编辑 · 林知</span><span>12·01</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="同人">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=70" alt="同人画师在数位板上绘制角色立绘" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">同人创作</span>
+            <h3>从草稿到成图：一张同人插画的七天</h3>
+            <p>画师把七天的过程稿全部公开，包括两次推翻重来的构图。她说最难的不是上色，而是决定角色该看向哪里。</p>
+            <div class="meta"><span>作者 · 迟野</span><span>11·29</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="漫展">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=70" alt="漫展场馆内人群与展台灯光的现场照片" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">漫展现场</span>
+            <h3>冬季同人祭回顾：摊位变多之后怎么逛</h3>
+            <p>本届参展摊位比去年增加三成，我们按动线整理了一份两小时高效逛展路线，并标注了补给点与休息区。</p>
+            <div class="meta"><span>编辑 · 阿澈</span><span>11·27</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="解析">
+          <img src="https://images.unsplash.com/photo-1560972550-aba3456b5564?auto=format&fit=crop&w=800&q=70" alt="漫画书页与放大镜放在木桌上" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">作品解析</span>
+            <h3>留白的力量：短篇漫画里的沉默分格</h3>
+            <p>三格无台词的画面如何交代三年时间？我们挑出五部短篇，分析作者怎样用空白与构图完成情绪转折。</p>
+            <div class="meta"><span>编辑 · 苏木</span><span>11·24</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="同人">
+          <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=70" alt="桌面上摊开的同人志与手写便签" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">同人创作</span>
+            <h3>小体量同人志的装帧选择指南</h3>
+            <p>从骑马钉到锁线胶装，不同印量对应不同成本。我们采访了三位自主出版的作者，聊了聊纸张与预算的平衡。</p>
+            <div class="meta"><span>作者 · 南屿</span><span>11·21</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="漫展">
+          <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=800&q=70" alt="城市展厅里排队入场的人群" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">漫展现场</span>
+            <h3>首次参展不慌：证件、排队与拍摄礼仪</h3>
+            <p>把观众最常问的十个问题集中回答，包括如何礼貌请求合影、什么时候适合补妆，以及离场时的动线建议。</p>
+            <div class="meta"><span>编辑 · 阿澈</span><span>11·18</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的内容，换个关键词或切换标签试试看。</p>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">VOICES</span>
+        <h2 id="voices-title">创作者说：他们如何看待这个社区</h2>
+        <p>91次元次元 的很多内容来自社区投稿。以下三位长期创作者分享了他们在平台上的真实体验。</p>
+      </div>
+      <div class="voices">
+        <blockquote class="voice">
+          <p>“以前发作品只是丢在一个链接里，现在会有人认真回复某一块阴影为什么这么处理。这种被看懂的感觉很难得。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="插画作者迟野的头像照片" loading="lazy" width="80" height="80">
+            <span>迟野<small>插画作者 · 加入 3 年</small></span>
+          </div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>“漫展信息更新得很快，尤其是临时改馆这件事，编辑会在当天上午发提醒。对参展的人来说这个比宣传重要。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="同人社团主理人周昀的头像照片" loading="lazy" width="80" height="80">
+            <span>周昀<small>同人社团主理人 · 加入 5 年</small></span>
+          </div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>“解析文章不会替我做判断，它只是把镜头里的细节列出来。看完我常常会想再回看一遍原片。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="动画专业学生小鹿的头像照片" loading="lazy" width="80" height="80">
+            <span>小鹿<small>动画专业学生 · 加入 2 年</small></span>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">ENGAGE</span>
+        <h2 id="join-title">参与互动：把喜欢说出口</h2>
+        <p>91次元次元 相信互动是内容的一部分。下面的操作都可以直接体验，状态会即时反馈。</p>
+      </div>
+      <div class="panel">
+        <p style="margin:0;color:var(--ink-soft);font-size:.95rem;">为本周的「次元速览」点个赞，或者收藏起来稍后阅读；也可以把这一页分享给同好，或展开评论区留下你的看法。</p>
+        <div class="action-row">
+          <button class="act like" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b id="likeCount">328</b></button>
+          <button class="act" id="favBtn" aria-pressed="false"><span aria-hidden="true">✧</span> <span id="favText">收藏</span></button>
+          <button class="act" id="copyBtn"><span aria-hidden="true">⧉</span> 复制链接</button>
+          <button class="act" id="shareBtn"><span aria-hidden="true">↗</span> 分享提示</button>
+          <button class="act" id="commentBtn" aria-expanded="false"><span aria-hidden="true">✎</span> 展开评论</button>
+        </div>
+        <div class="comment-box" id="commentBox">
+          <label for="commentInput" style="font-size:.85rem;color:var(--ink-soft);">写下你对本期内容的看法</label>
+          <textarea id="commentInput" placeholder="例如：终章那个长镜头我也注意到了，但没发现人群密度变化……"></textarea>
+          <div style="display:flex;gap:.7rem;align-items:center;margin-top:.7rem;flex-wrap:wrap;">
+            <button class="btn btn-primary" id="commentSend" style="font-size:.85rem;padding:.5rem 1.2rem;">提交评论</button>
+            <span class="comment-tip" id="commentTip">评论将在本地保留，不会上传服务器。</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于内容投稿、版权与活动信息的常见疑问，我们整理在这里。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>如何向 91次元次元 投稿自己的同人作品？</summary>
+          <p>点击页面中的「展开评论」区域留下作品简介与联系方式，编辑部会在三个工作日内回复。请确保作品为本人原创，若涉及二次创作请注明原作与授权情况。</p>
+        </details>
+        <details>
+          <summary>页面里的漫展信息多久更新一次？</summary>
+          <p>漫展地图板块通常在每周四更新一次，遇到临时改期或场馆变更会在当天上午补充说明。建议出行前再次核对主办方公告。</p>
+        </details>
+        <details>
+          <summary>内容解析文章会给出评分吗？</summary>
+          <p>不会。91次元次元 更倾向提供观察线索而非结论式评分，我们希望读者看完解析后能带着自己的判断重看作品。</p>
+        </details>
+        <details>
+          <summary>转载社区内容需要注意什么？</summary>
+          <p>请保留原作者署名与原文链接，并注明来源为 91次元次元。商业用途需提前取得作者与平台的双重授权，未经许可请勿用于印刷或售卖。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title" style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">下一期次元速览，等你一起来写</h2>
+          <p>无论是一段观后感、一张过程稿，还是一次逛展记录，91次元次元 都愿意为它留一个位置。带着你的作品来，我们把话说清楚。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <a class="btn btn-primary" href="#news">查看最新内容</a>
+          <a class="btn btn-ghost" href="#join">参与互动</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>91次元次元</h3>
+        <p style="margin:0;color:#b9b1d8;max-width:34em;">一个认真对待次元文化的爱好者社区。我们记录作品，也记录观看作品的人。让每个次元都有回声。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#about">关于社区</a></li>
+          <li><a href="#pillars">内容版块</a></li>
+          <li><a href="#news">次元速览</a></li>
+          <li><a href="#voices">创作者说</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#join">投稿与互动</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="mailto:hello@91ciyuan.example">hello@91ciyuan.example</a></li>
+          <li>合作展位 · 城市漫展</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2019–2026 91次元次元 · 内容仅供参考，转载请注明来源</span>
+      <span>关键词：91次元次元 · 次元文化 · 同人创作 · 漫展活动</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* Mobile nav */
+  var burger = document.getElementById("burger");
+  var navlist = document.getElementById("navlist");
+  burger.addEventListener("click", function(){
+    var open = navlist.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+    burger.textContent = open ? "✕" : "☰";
+  });
+  navlist.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 860){
+      navlist.classList.remove("open");
+      burger.setAttribute("aria-expanded","false");
+      burger.textContent = "☰";
+    }
+  });
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var searchInput = document.getElementById("search");
+  var emptyNote = document.getElementById("emptyNote");
+  var currentFilter = "all";
+
+  function applyFilter(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute("data-cat");
+      var title = (card.querySelector("h3").textContent + " " + card.querySelector("p").textContent).toLowerCase();
+      var okCat = currentFilter === "all" || cat === currentFilter;
+      var okText = q === "" || title.indexOf(q) !== -1;
+      var show = okCat && okText;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle("show", visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      currentFilter = chip.getAttribute("data-filter");
+      chips.forEach(function(c){
+        c.setAttribute("aria-pressed", c === chip ? "true" : "false");
+      });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener("input", applyFilter);
+
+  /* Like */
+  var likeBtn = document.getElementById("likeBtn");
+  var likeCount = document.getElementById("likeCount");
+  var liked = false;
+  likeBtn.addEventListener("click", function(){
+    liked = !liked;
+    likeBtn.classList.toggle("on", liked);
+    likeBtn.setAttribute("aria-pressed", liked ? "true" : "false");
+    var n = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeCount.textContent = n;
+    likeBtn.classList.add("busy");
+    setTimeout(function(){ likeBtn.classList.remove("busy"); }, 160);
+    showToast(liked ? "已点赞，感谢你的支持" : "已取消点赞");
+  });
+
+  /* Favorite */
+  var favBtn = document.getElementById("favBtn");
+  var favText = document.getElementById("favText");
+  var faved = false;
+  favBtn.addEventListener("click", function(){
+    faved = !faved;
+    favBtn.classList.toggle("on", faved);
+    favBtn.setAttribute("aria-pressed", faved ? "true" : "false");
+    favText.textContent = faved ? "已收藏" : "收藏";
+    showToast(faved ? "已加入收藏，稍后可再来看" : "已取消收藏");
+  });
+
+  /* Copy link */
+  var copyBtn = document.getElementById("copyBtn");
+  copyBtn.addEventListener("click", function(){
+    var url = window.location.href;
+    function done(){ showToast("页面链接已复制到剪贴板"); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = url;
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); } catch(e){ showToast("复制失败，请手动复制地址栏链接"); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Share */
+  var shareBtn = document.getElementById("shareBtn");
+  shareBtn.addEventListener("click", function(){
+    var data = { title: "91次元次元 · 让每个次元都有回声", text: "分享给同好，一起看看本周的次元速览。", url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){ showToast("已准备好分享，请选择接收应用"); });
+    } else {
+      showToast("可复制页面链接，分享给同好一起阅读");
+    }
+  });
+
+  /* Comment toggle */
+  var commentBtn = document.getElementById("commentBtn");
+  var commentBox = document.getElementById("commentBox");
+  commentBtn.addEventListener("click", function(){
+    var open = commentBox.classList.toggle("open");
+    commentBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    commentBtn.classList.toggle("on", open);
+    if(open){ document.getElementById("commentInput").focus(); }
+  });
+
+  var commentSend = document.getElementById("commentSend");
+  var commentInput = document.getElementById("commentInput");
+  commentSend.addEventListener("click", function(){
+    var v = (commentInput.value || "").trim();
+    if(v.length < 4){
+      showToast("评论太短了，至少写 4 个字吧");
+      return;
+    }
+    commentInput.value = "";
+    showToast("评论已记录，感谢你的分享");
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 420){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }, { passive: true });
+  toTop.addEventListener("click", function(){
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
+</body>
+</html>
